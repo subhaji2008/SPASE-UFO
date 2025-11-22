@@ -1,0 +1,10 @@
+ <style>
+    :root{background:#000;color:#fff}
+    html,body{height:100%;margin:0;font-family:system-ui,Segoe UI,Roboto,Arial}
+    #gameWrap{display:flex;align-items:center;justify-content:center;height:100vh}
+    canvas{background:#000;display:block;border:4px solid rgba(255,255,255,0.04);box-shadow:0 8px 30px rgba(0,0,0,0.7)}
+    #ui{position:fixed;left:16px;top:16px;color:#bfefff;font-weight:600}
+    #msg{position:fixed;right:16px;top:16px;color:#ffdf6b;font-weight:700}
+    #controls{position:fixed;left:16px;bottom:16px;color:#9ef;text-shadow:0 0 6px rgba(0,0,0,0.6)}
+    button{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.06);color:#fff;padding:8px 12px;border-radius:8px;cursor:pointer}
+  </style>
